@@ -18,6 +18,10 @@ class ButtonBaker extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             spacing: 15,
             children: [
+              Hero(
+                tag: '1',
+                child: Image.asset("assets/app_logo.png")),
+              Spacer(),
               FilledButton(
                 onPressed: () => context.push(NamedRouter.screenButtonOne),
                 child: Text('one'),
